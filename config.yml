@@ -11,13 +11,13 @@ taxonomies:
     tag: tags
 
 menu:
-    main:
+    main: []
         # - name: Books
         #   url: books/
         #   weight: 5 
-        - name: Papers
-          url: papers/
-          weight: 2
+        # - name: Papers
+        #   url: papers/
+        #   weight: 2
         # - name: Courses
         #   url: courses/
         #   weight: 3
@@ -55,7 +55,9 @@ params:
     profileMode:
           enabled: true
           title: Rui Ota
-          subtitle: "I am a Professor in School of Commerce at Meiji University, Japan. My research fields are international trade and finance."
+          subtitle: "I am a professor in the School of Commerce at Meiji University, Japan. I study how consumers learn about product quality, and how that learning shapes prices, trade, and welfare. My current work asks what changes when AI agents do the learning and recommending, and when data itself is traded across borders. I also use large language models to measure monetary policy uncertainty, and I teach international finance."
+          researchInterestsTitle: Research interests
+          researchInterests: "International Finance, International Trade, Market Quality, Social Learning, AI and Large Language Models"
           imageUrl: picture.jpeg
           imageWidth: 160
           imageHeight: 160
@@ -79,7 +81,7 @@ params:
         - name: CV
           url: cv.pdf
         - name: Email
-          url: mailto:rui.ota@gmail.com
+          url: mailto:rui@meiji.ac.jp
         # - name: Zoom
         #   url: https://www.zoom.us/my/user
         # - name: Location

@@ -30,6 +30,23 @@
     margin-top: 8px;
 }
 
+/* Research interests */
+
+.research-interests {
+    margin-top: 8px;
+}
+
+.research-interests h2 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: var(--line-height);
+    margin: 0 0 4px;
+}
+
+.research-interests span {
+    color: var(--secondary);
+}
+
 /* Horizontal lines */
 
 .profile-rule {

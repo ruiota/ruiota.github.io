@@ -34,6 +34,12 @@
         {{- /* Profile rules */ -}}
         <hr class="profile-rule">
         <span>{{ .subtitle | markdownify }}</span>
+        {{- if .researchInterests }}
+        <div class="research-interests">
+            <h2>{{ .researchInterestsTitle | default "Research interests" }}</h2>
+            <span>{{ .researchInterests | markdownify }}</span>
+        </div>
+        {{- end }}
         <hr class="profile-rule">
         {{- partial "social_icons.html" -}}
         <hr class="profile-rule">
