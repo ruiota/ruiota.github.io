@@ -79,7 +79,7 @@ params:
         - name: CV
           url: cv.pdf
         - name: Email
-          url: mailto:rui@meiji.ac.jp
+          url: mailto:rui.ota@gmail.com
         # - name: Zoom
         #   url: https://www.zoom.us/my/user
         # - name: Location
