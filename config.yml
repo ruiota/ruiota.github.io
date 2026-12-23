@@ -11,13 +11,16 @@ taxonomies:
     tag: tags
 
 menu:
-    main: []
+    main:
         # - name: Books
         #   url: books/
         #   weight: 5 
-        # - name: Papers
-        #   url: papers/
-        #   weight: 2
+        - name: Papers
+          url: papers/
+          weight: 1
+        - name: Research Unit (MQSL)
+          url: https://mqsl.ruiota.org
+          weight: 2
         # - name: Courses
         #   url: courses/
         #   weight: 3
